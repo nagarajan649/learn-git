@@ -2,5 +2,3 @@
 this the git course am learning
 This is file from file_modify branch
 This the file copy of the original file form file_modify branch to modify_new branch
-This is resolve conflicts learning part
-this is git diff training
